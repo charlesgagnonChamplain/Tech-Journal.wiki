@@ -11,7 +11,7 @@ How to Turn Windows Firewall Off:
 * On left hand side, select turn firewall on or off
 * Change both private and public to off
 
-# Using the Postal Analogy
+# Using the Postal Analogy - What do we know about networks?
 
 Connectivity:
 * We need systems to be connected
