@@ -1,2 +1,2 @@
-The command [[ping]] can be used in the command line to send a request over the network to a specific device. It will return the statistics including if the packets were received or not and the speed it took.
-* To use the [[ping]] command, type 'ping' followed by an IP address to send a signal to that address
+The command ping can be used in the command line to send a request over the network to a specific device. It will return the statistics including if the packets were received or not and the speed it took.
+* To use the ping command, type 'ping' followed by an IP address to send a signal to that address
