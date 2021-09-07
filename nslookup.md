@@ -1,0 +1,2 @@
+The command 'nslookup' is a network administration command-line tool for querying the Domain Name System (DNS) to obtain the mapping between domain name and IP address, or other DNS records.
+* To use the 'nslookup' command, type 'nslookup' followed by a destination such as IP or Domain Name.
