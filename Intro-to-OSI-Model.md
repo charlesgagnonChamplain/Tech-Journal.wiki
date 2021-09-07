@@ -4,6 +4,10 @@ OSI Model:
 * Open Systems Interconnection (OSI) is a network protocol framework that uses 7 layers
 * The 7 layers define the different stages that data must go through to travel from one device to another over a network
 
+Why is the OSI Model important?
+* Give a visual description of what is going on with a particular networking system. 
+  * Easy troubleshooting and a standard to work with.
+
 # OSI Model
 
 7 - Application - Away
