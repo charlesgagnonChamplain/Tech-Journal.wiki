@@ -1,0 +1,2 @@
+The tracert command is a Command Prompt command that's used to show several details about the path that a packet takes from the computer or device you're on to whatever destination you specify.
+* To use the tracert command, type 'tracert' then followed by a destination by IP or Domain Name
