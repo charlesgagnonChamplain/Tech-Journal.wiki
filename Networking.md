@@ -1,8 +1,5 @@
 # General Notes
 
-How to open command prompt:
-* In the search toolbar, search for ‘cmd’ and open the command prompt
-
 How to change VM adapter from NAT to Bridged:
 * Go to the VM dropdown in VMWare
 * Go to settings
