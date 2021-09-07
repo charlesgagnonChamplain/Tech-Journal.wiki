@@ -1,8 +1,11 @@
 # Charles' Tech Journal
 ## Course Journal
-* [[NET150-F21]]
+* [[NET150-F21]] - LABS
 
 ***
 
 # Topics
-* [[Networking]]
+* [[Intro to Networking]]
+* [[Intro to OSI Model]] todo
+* [[Topologies]] todo
+* [[Addressing]] todo
