@@ -1,0 +1,3 @@
+The command 'ipconfig' can be used in the command line to that is used to manage the IP address assigned to the machine it is running in. Used without any additional parameters, it displays the computer's currently assigned IP, subnet mask and default gateway addresses.
+
+* To use the ipconfig command, type 'ipconfig' to display the general network configurations, otherwise type 'ipconfig /all' to display all the network configurations of the system
