@@ -1,6 +1,4 @@
-# General Notes
-
-## OSI Model:
+# OSI Model Notes:
 * Open Systems Interconnection (OSI) is a network protocol framework that uses 7 layers
 * The 7 layers define the different stages that data must go through to travel from one device to another over a network
 
