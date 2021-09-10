@@ -1,5 +1,5 @@
 # General Notes
-MAC and NIC:
+## MAC and NIC:
 * Networked devices, have an electronic hardware interface to the LAN called a Network Interface Card (NIC)
 * The NIC contains a unique network address called the MAC address.
 * The MAC address is 6 bytes (48 bits) in length. 
@@ -10,7 +10,7 @@ MAC and NIC:
 * The last 6 hexadecimal values are unique numbers assigned by the vendor
 
 
-3 components to a computers network address:
+## 3 components to a computers network address:
 1. Network ID: First part of IP Address 
     * Think ZIP Code
 2. Host ID: Second part of IP Address
@@ -18,14 +18,16 @@ MAC and NIC:
 3. MAC Address: Unique to every network adapter
     * Also like a street address
 
-* IP Address includes both the Network ID (zip code) and Host ID (street address)
-
-Wireshark:
+## Wireshark:
 * Popular tool for “capturing” network traffic
   * Also called “sniffing”
 * Captures all traffic to and from local host
 * Will parse packet “headers” and display the info in an organized way
 * Can filter results to show specific sessions, protocols, hosts etc.
+
+
+* IP Address includes both the Network ID (zip code) and Host ID (street address)
+
 
 Protocols:
 * Protocols are rules governing communication between devices or applications 
