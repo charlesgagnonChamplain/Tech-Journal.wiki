@@ -25,9 +25,8 @@
 * Will parse packet “headers” and display the info in an organized way
 * Can filter results to show specific sessions, protocols, hosts etc.
 
-
+## IP:
 * IP Address includes both the Network ID (zip code) and Host ID (street address)
-
 
 Protocols:
 * Protocols are rules governing communication between devices or applications 
