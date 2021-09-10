@@ -5,7 +5,17 @@ MAC and NIC:
 * The MAC address is 6 bytes (48 bits) in length. 
 * The address is displayed in 12 hexadecimal digits
    * ex: 33:c4:d8:90:e2:fb
+* A MAC address is really a string of 48 1’s and 0’s
+* The first 6 hexadecimal codes are used to indicate the vendor of the network interface
+* The last 6 hexadecimal values are unique numbers assigned by the vendor
 
+3 components to a computers network address
+1. Network ID: First part of IP Address 
+  * Think ZIP Code
+2. Host ID: Second part of IP Address
+  * Think street address
+3. MAC Address: Unique to every network adapter
+  * Also like a street address
 
 
 Protocols:
