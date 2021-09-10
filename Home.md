@@ -6,4 +6,4 @@
 * [[Intro to Networking]]
 * [[Intro to OSI Model]]
 * [[Topologies]]
-* [[Addressing]] todo
+* [[Addressing]]
