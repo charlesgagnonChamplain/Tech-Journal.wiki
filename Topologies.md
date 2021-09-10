@@ -1,5 +1,18 @@
 # General Notes
 
+There are some common acronyms used to broadly define “types of networks”:
+* WAN - Wide Area Network (Country/Continent)
+* MAN - Metropolitan Area Network (City)
+* LAN - Local Area Network (Room/Building)
+* PAN - Personal Area Network (Around a person)
+* etc.
+
+## LANs
+* A LAN is a computer network that interconnects computers within a limited area such as a residence, school, laboratory, university campus or office building.
+* In contrast, a wide area network (WAN): typically covers a larger geographic distance and also generally involves leased telecommunication circuits
+
+
+
 Protocols:
 * Protocols are rules governing communication between devices or applications 
 * A particular set of rules for having a conversation between two computers to convey a specific set of information.
