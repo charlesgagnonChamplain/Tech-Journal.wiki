@@ -1,6 +1,6 @@
 # Charles' Tech Journal
 ## Course Journal
-* [[NET150-F21]] - LABS
+* Labs - [[NET150-F21]]
 
 ## Topics
 * [[Intro to Networking]]
