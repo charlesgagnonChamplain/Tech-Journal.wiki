@@ -9,6 +9,7 @@ MAC and NIC:
 * The first 6 hexadecimal codes are used to indicate the vendor of the network interface
 * The last 6 hexadecimal values are unique numbers assigned by the vendor
 
+
 3 components to a computers network address:
 1. Network ID: First part of IP Address 
     * Think ZIP Code
@@ -17,6 +18,14 @@ MAC and NIC:
 3. MAC Address: Unique to every network adapter
     * Also like a street address
 
+* IP Address includes both the Network ID (zip code) and Host ID (street address)
+
+Wireshark:
+* Popular tool for “capturing” network traffic
+  * Also called “sniffing”
+* Captures all traffic to and from local host
+* Will parse packet “headers” and display the info in an organized way
+* Can filter results to show specific sessions, protocols, hosts etc.
 
 Protocols:
 * Protocols are rules governing communication between devices or applications 
