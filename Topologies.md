@@ -45,3 +45,9 @@ Star Topology
 * Cons: Uses lots of cabling. If central device fails, network is down
 
 ![](https://www.computerhope.com/jargon/s/star.gif)
+
+Star-Mesh Hybrid Topology
+* In the modern Enterprise Network – we see a Star-Mesh Hybrid
+* Balance of efficiency and redundancy
+* Star is used to connect user devices
+* But backbone devices are meshed
