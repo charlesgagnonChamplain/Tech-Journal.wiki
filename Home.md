@@ -2,9 +2,7 @@
 ## Course Journal
 * [[NET150-F21]] - LABS
 
-***
-
-# Topics
+## Topics
 * [[Intro to Networking]]
 * [[Intro to OSI Model]]
 * [[Topologies]] todo
