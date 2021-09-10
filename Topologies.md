@@ -11,7 +11,15 @@ There are some common acronyms used to broadly define “types of networks”:
 * A LAN is a computer network that interconnects computers within a limited area such as a residence, school, laboratory, university campus or office building.
 * In contrast, a wide area network (WAN): typically covers a larger geographic distance and also generally involves leased telecommunication circuits
 
+The two most common technologies used on modern LANs are:
+* Ethernet: Protocol and standards used for “wired” communications
+* Wi-Fi: Protocol and standards used for “wireless” communications
 
+## Topology Types
+Bus Topology
+* Pros: Simple, Used less cable
+* Cons: Break in cable... Whole network is down!
+![](https://www.omnisecu.com/images/basic-networking/bus-topology.jpg)
 
 Protocols:
 * Protocols are rules governing communication between devices or applications 
