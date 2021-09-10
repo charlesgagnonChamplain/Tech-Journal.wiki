@@ -17,9 +17,26 @@ The two most common technologies used on modern LANs are:
 
 ## Topology Types
 Bus Topology
+* Common in original Ethernet networks that used coaxial cable
+* The cable would string one device to the next
 * Pros: Simple, Used less cable
 * Cons: Break in cable... Whole network is down!
+
 ![](https://www.omnisecu.com/images/basic-networking/bus-topology.jpg)
+
+Ring Topology
+* Not commonly used on traditional LANs
+* May be found in factories and other specialized networks
+* Pros: Every system gets their turn! No collisions and predictable
+* Cons: Many systems are often idle, so... can be inefficient on “bursty” nets
+
+![](https://www.computerhope.com/jargon/r/ring.gif)
+
+
+
+
+
+
 
 
 ***
