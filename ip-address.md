@@ -1,0 +1,1 @@
+First 7 bytes are your network identifier, whereas the last 3 are your device specific address.
