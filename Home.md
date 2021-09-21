@@ -8,5 +8,5 @@
 * [[Intro to OSI Model]]
 * [[Topologies]]
 * [[Addressing]]
-* [[LAN and ARP]] todo
+* [[LAN and ARP]]
 * [[Packet Tracer]]
