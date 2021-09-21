@@ -8,4 +8,4 @@
 * [[Intro to OSI Model]]
 * [[Topologies]]
 * [[Addressing]]
-* [[LAN]] todo
+* [[LAN and ARP]] todo
