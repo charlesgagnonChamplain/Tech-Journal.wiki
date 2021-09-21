@@ -25,4 +25,4 @@
 * Learn addresses by watching packets
 * When switch is first turned on, it acts like a hub until table is built.
 * When switches don’t know a MAC it will “flood” out all ports (like a hub)
-[Switch VS Hub](files/switchvshub.pdf "Switch vs Hub PDF")
+[Switch VS Hub]("C:\Users\charl\OneDrive\Pictures\switchvshub.PNG" "Switch vs Hub PDF")
