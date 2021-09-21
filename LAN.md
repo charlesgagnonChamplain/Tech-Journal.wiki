@@ -1,1 +1,1 @@
-Hub is layer 1 whereas a switch is layer 2
+ 
