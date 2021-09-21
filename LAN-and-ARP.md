@@ -25,4 +25,30 @@
 * Learn addresses by watching packets
 * When switch is first turned on, it acts like a hub until table is built.
 * When switches don’t know a MAC it will “flood” out all ports (like a hub)
-[Switch VS Hub](Pictures\switchvshub.PNG" "Switch vs Hub PDF")
+
+## Switch VS Hub
+* Hubs (Obsolete)
+  * Layer 1 Device - examine only the bits
+  * Whatever comes in one interface is forwarded out of all other interfaces (except the one that it came on)
+  * Half-duplex interfaces - only one device can send or we have a collision
+* Switches
+  * Layer 2 Device - examine ethernet frames
+  * MAC Address Tables - filter or flood ethernet frames
+  * Unknown unicast is when the destination MAC Address is not in the switches MAC Address table
+  * Full-duplex interfaces - can both send an receive at the same time with no collisions
+
+## ARP and IP Analogy
+* I ask you to deliver a package to: 124 Chauncey Street Burlington, VT 05401
+* That is like having the IP address - it is unique to a location anywhere in the world - just as an IP is unique to a host on the Internet
+  * But if I sent you out the door, could you deliver the packet even though we are in the same zip code?
+* So how do you deliver to 124 Chauncey St, 05401? Google Maps? Ask Siri? That is what ARP does.
+* It is the equivalent of asking all homes in the 05401 zip code which one is 124 Chauncey St.
+* Instead- it uses MAC addresses
+* It would be inefficient to ARP Broadcast for the same IP over and over again
+* Operating Systems use ARP Cache to store the MAC address of recently resolved IP addresses
+* Arp command will show info on the cache
+
+## ARP and Default Gateway
+* The systems sends an ARP request to the Default Gateway
+* The Layer 2 Header (Source and Destination MAC) are always addressed for direct NIC-to-NIC communication
+* So even if the packet is intended for Google, the destination MAC will always be the next NIC •As a packet crosses networks - the Layer 3 Header (IP) stays the same but, the Layer 2 Header (MAC) is re-written as it crosses each router
