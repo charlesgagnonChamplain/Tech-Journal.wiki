@@ -17,7 +17,7 @@
 * Keep track of which MAC addresses are connected to which physical ports
 
 ## Switch Tables
-* Switches store MAC address and Port information in a table
+* Switches store MAC address and Port information in a table, NOT IP ADDRESSES
 * Different Names for table
   * CAM Table
   * MAC Table
