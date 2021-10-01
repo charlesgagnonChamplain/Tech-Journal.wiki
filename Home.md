@@ -1,13 +1,13 @@
 # Charles' Tech Journal
 ## [Labs](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs)
-* [Lab 1-1 - Network Connectivity](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#9321-lab-1-1)
-* [Lab 2-1 - Intro To Packet Tracer](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#9721-lab-2-1)
-* [Lab 2-2 - Observing LAN](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#91021-lab-2-2)
-* [Lab 3-1 - ARP Obervation](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#91221-lab-3-1)
-* [Lab 4-1 - Simple Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92021-lab-4-1)
-* [Lab 4-2 - Observing ARP in Packet Tracer](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92021-lab-4-2)
-* [Lab 4-3 - Simple Two Network](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92021-lab-4-3)
-* [Lab 5-1 - Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92821-lab-5-1)
+* [Lab 1-1 - Network Connectivity](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#9321-lab-1-1)
+* [Lab 2-1 - Intro To Packet Tracer](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#9721-lab-2-1)
+* [Lab 2-2 - Observing LAN](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#91021-lab-2-2)
+* [Lab 3-1 - ARP Obervation](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#91221-lab-3-1)
+* [Lab 4-1 - Simple Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92021-lab-4-1)
+* [Lab 4-2 - Observing ARP in Packet Tracer](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92021-lab-4-2)
+* [Lab 4-3 - Simple Two Network](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92021-lab-4-3)
+* [Lab 5-1 - Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92821-lab-5-1)
 
 ## Topics
 * [[Intro to Networking]]
