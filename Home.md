@@ -8,10 +8,6 @@
 * [Lab 4-2 - Observing ARP in Packet Tracer](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92021-lab-4-2)
 * [Lab 4-3 - Simple Two Network](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92021-lab-4-3)
 * [Lab 5-1 - Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/NET150-F21#92821-lab-5-1)
-* 
-* 
- 
-## [[Quizzes]] todo
 
 ## Topics
 * [[Intro to Networking]]
