@@ -1,4 +1,3 @@
-# Labs
 ## 9/3/21 Lab 1-1
 * In this lab we tested simple network connectivity using common command-line tools like [[ping]], [[tracert]], and [[nslookup]].  Introduced concepts of IP addresses and hostnames.
   * To open the command prompt on windows, in the search toolbar, search for ‘cmd’ and open the command prompt
