@@ -8,32 +8,15 @@ Why is the OSI Model important?
 
 ## The OSI Model
 
-7 - Application - Away
-* Network: The data that the computer is sending/receiving
-  * “I would like to view the webpage www.google.com”
-* Letter: The body of the letter
-  * “To whom it may concern, I would like to commend your organization for the excellent service I received….”
-
-6 - Presentation - Pizza
-* Network: Compression, encryption, other encoding
-* Letter: Is it in code, abbreviated (texting?)
-
-5 - Session - Sausage
-* Network: Session set up and teardown
-* Letter: Tracking Number
-
-4 - Transport - Throw
-* Network: Port numbers tell receiver what application the data is for
-  * Port 80 – HTTP web traffic
-  * Port 25 – SMTP e-mail
-  * Port 22 - SSH
-* Letter: Internal routing info on envelope
-  * Suite 36
-  * Dept. C9
-
-3 - Network - Not
-* Network: IP addresses of sender and receiver
-* Letter: Street address and zip code of sender and receiver
+1 - Physical - Please
+* Network: Physically send the bits over media
+  * Copper wires
+  * Fiber optic
+  * Radio waves
+* Letter: What service to use
+  * USPS
+  * UPS
+  * FedEx
 
 2 - Data Link - Do
 * Network: Defines how the packets get onto the media
@@ -44,12 +27,29 @@ Why is the OSI Model important?
   * Take it to Post Office
   * Drop it in mailbox
 
-1 - Physical - Please
-* Network: Physically send the bits over media
-  * Copper wires
-  * Fiber optic
-  * Radio waves
-* Letter: What service to use
-  * USPS
-  * UPS
-  * FedEx
+3 - Network - Not
+* Network: IP addresses of sender and receiver
+* Letter: Street address and zip code of sender and receiver
+
+4 - Transport - Throw
+* Network: Port numbers tell receiver what application the data is for
+  * Port 80 – HTTP web traffic
+  * Port 25 – SMTP e-mail
+  * Port 22 - SSH
+* Letter: Internal routing info on envelope
+  * Suite 36
+  * Dept. C9
+
+5 - Session - Sausage
+* Network: Session set up and teardown
+* Letter: Tracking Number
+
+6 - Presentation - Pizza
+* Network: Compression, encryption, other encoding
+* Letter: Is it in code, abbreviated (texting?)
+
+7 - Application - Away
+* Network: The data that the computer is sending/receiving
+  * “I would like to view the webpage www.google.com”
+* Letter: The body of the letter
+  * “To whom it may concern, I would like to commend your organization for the excellent service I received….”
