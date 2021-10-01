@@ -26,7 +26,8 @@
 * Can filter results to show specific sessions, protocols, hosts etc.
 
 ## IP:
-* IP Address includes both the Network ID (zip code) and Host ID (street address)
+* An IP address is a unique address that identifies a device on the internet or a local network. IP stands for "Internet Protocol," which is the set of rules governing the format of data sent via the internet or local network.
+* 32 bits total, first two sections are your Network ID or the number assigned to your network, last two sections are your unique Host ID.
 
 ## Protocols:
 * Protocols are rules governing communication between devices or applications 
