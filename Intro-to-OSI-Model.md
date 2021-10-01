@@ -9,6 +9,7 @@ Why is the OSI Model important?
 ## The OSI Model
 
 1 - Physical - Please
+* Hub, Cables, Repeaters
 * Network: Physically send the bits over media
   * Copper wires
   * Fiber optic
@@ -19,6 +20,7 @@ Why is the OSI Model important?
   * FedEx
 
 2 - Data Link - Do
+* MAC Address, NIC, Switch, Ethernet
 * Network: Defines how the packets get onto the media
   * When is it safe to send – prevent collisions
   * Is the recipient ready to receive
@@ -28,6 +30,7 @@ Why is the OSI Model important?
   * Drop it in mailbox
 
 3 - Network - Not
+* Router, IP, Default Gateway
 * Network: IP addresses of sender and receiver
 * Letter: Street address and zip code of sender and receiver
 
