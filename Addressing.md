@@ -27,7 +27,7 @@
 
 ## IP:
 * An IP address is a unique address that identifies a device on the internet or a local network. IP stands for "Internet Protocol," which is the set of rules governing the format of data sent via the internet or local network.
-* 32 bits total, first two sections are your Network ID or the number assigned to your network, last two sections are your unique Host ID assigned to your machine.
+* 32 bits total, first three sections (24 bits) are your Network ID or the number assigned to your network, last section (8 bits) are your unique Host ID assigned to your machine.
 
 ## Protocols:
 * Protocols are rules governing communication between devices or applications 
