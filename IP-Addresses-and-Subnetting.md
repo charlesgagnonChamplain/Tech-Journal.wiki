@@ -48,7 +48,7 @@
 
 
 
-## Subnet Mask Example
+## Subnet Mask Example #1
 * Network Address: 192.170.3.0/24
 * We want 8 subnets
   * 2^x = 8
@@ -56,4 +56,24 @@
 * Take 3 bits from our host to go from 1 1 1 1 1 1 1 1 (8) to 1 1 1 1 1 (5)
   * 2^5(remaining bits) = 32 remaining hosts
 * Add the x value for subnets to the /24 to get /27 to make the new subnet mask of 192.170.3.0/27
-* Then increment the IP Addresses by the remaining host number - 1 because counting starts at 0
+* First IP address is the subnet ID + 1
+* Last IP address is the Broadcast IP - 1
+
+## Subnet Mask Example #2 - For IP 192.168.3.111
+* The binary representation of your IP Address
+  * 11000000.10101000.00000011.01101111
+* The binary representation of your Network Mask
+  * 11111111.11111111.11111111.00000000
+* The CIDR/Slash Representation of your Network Mask
+  * 192.168.3.111/24
+* The Network ID
+  * 192.168.3
+* The Host ID
+  * 111
+* The First Usable Host IP in your Network
+  * 1
+* The Last Usable Host IP in your Network
+  * 254
+* The Broadcast IP
+  * 192.168.3.255
+
