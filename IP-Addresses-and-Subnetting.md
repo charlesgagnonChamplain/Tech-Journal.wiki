@@ -49,11 +49,14 @@
 * For slash notation, add up the 1's in binary in the subnet mask
 
 ## Subnetting
-* 
+* Take digits from the host portion of the network IP and turn then reserve them for subnets
+  * We take n amount of digits for the equation 2^n = number of subnets wanted
+  * Then with the different combinations of 1's and 0's, those will be the new subnets for your IP
+  * Every increment is the subnet mask in binary
 * Since you can't use all 1's because of the broadcast IP or all 0's
 * Host range is from all 0's to the last spot with a 1 all the way to 
-  * Min: 0 0 0 0 0 0 0 1
-  * Max: 1 1 1 1 1 1 1 0 = 
+  * Min: 0 0 0 0 0 0 0 1 = 1
+  * Max: 1 1 1 1 1 1 1 0 = 254
 * First IP address is the subnet ID + 1
 * Last IP address is the Broadcast IP - 1
 
@@ -65,7 +68,6 @@
 * Take 3 bits from our host to go from 1 1 1 1 1 1 1 1 (8) to 1 1 1 1 1 (5)
   * 2^5(remaining bits) = 32 remaining hosts
 * Add the x value for subnets to the /24 to get /27 to make the new subnet mask of 192.170.3.0/27
-
 
 ## Subnet Mask Example #2 - For IP 192.168.3.111
 * The binary representation of your IP Address
@@ -79,9 +81,9 @@
 * The Host ID
   * 111
 * The First Usable Host IP in your Network
-  * 1
+  * 192.168.3.1
 * The Last Usable Host IP in your Network
-  * 254
+  * 192.168.3.254
 * The Broadcast IP
   * 192.168.3.255
 
