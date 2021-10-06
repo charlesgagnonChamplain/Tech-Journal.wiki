@@ -45,8 +45,8 @@
   * network (1) or 
   * the host (0) portion
 * Basically, a Subnet Mask indicates how many bits are used for the Network and how many for the Host
-
-
+* Example: 255.255.255.0
+* For slash notation, add up the 1's in binary in the subnet mask
 
 ## Subnet Mask Example #1
 * Network Address: 192.170.3.0/24
