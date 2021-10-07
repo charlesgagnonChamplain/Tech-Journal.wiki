@@ -57,6 +57,7 @@
 * Host range is from all 0's to the last spot with a 1 all the way to 
   * Min: 0 0 0 0 0 0 0 1 = 1
   * Max: 1 1 1 1 1 1 1 0 = 254
+* For the network address, bring down the 0's in the subnet mask
 * Broadcast IP Address is the last IP in the range of the subnet
   * If there are 4 subnets, there are increments of 64, so for the 2nd subnet, the broadcast IP will end in 127 since the 3rd subnet starts at 128
 * First IP address is the subnet ID + 1
@@ -88,5 +89,3 @@
   * 192.168.3.254
 * The Broadcast IP
   * 192.168.3.255
-
-## 7 Second Subnetting
