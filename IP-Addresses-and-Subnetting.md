@@ -45,18 +45,20 @@
   * network (1) or 
   * the host (0) portion
 * Basically, a Subnet Mask indicates how many bits are used for the Network and how many for the Host
-* Example: 255.255.255.0
+* Example: 255.255.255.0 includes 1 subnet
 * For slash notation, add up the 1's in binary in the subnet mask
 
 ## Subnetting
 * Take digits from the host portion of the network IP and turn then reserve them for subnets
   * We take n amount of digits for the equation 2^n = number of subnets wanted
   * Then with the different combinations of 1's and 0's, those will be the new subnets for your IP
-  * Every increment is the subnet mask in binary
+  * Every increment is 255/n where n is the number of subnets
 * Since you can't use all 1's because of the broadcast IP or all 0's
 * Host range is from all 0's to the last spot with a 1 all the way to 
   * Min: 0 0 0 0 0 0 0 1 = 1
   * Max: 1 1 1 1 1 1 1 0 = 254
+* Broadcast IP Address is the last IP in the range of the subnet
+  * If there are 4 subnets, there are increments of 64, so for the 2nd subnet, the broadcast IP will end in 127 since the 3rd subnet starts at 128
 * First IP address is the subnet ID + 1
 * Last IP address is the Broadcast IP - 1
 
@@ -87,3 +89,4 @@
 * The Broadcast IP
   * 192.168.3.255
 
+## 7 Second Subnetting
