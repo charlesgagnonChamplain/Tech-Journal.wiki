@@ -61,6 +61,9 @@
   * Router IP addresses for each port should be the same as the default gateway for each machine then the IP addresses of the machines should match the network that they are on by keeping the 3rd number in the IP the same for a single network, but changing the 4th
     * **EX: use 192.168.1.1 for the first network router port IP and default gateway, then 192.168.1.10, ...1.11, ...1.12 for machines AND THEN replace all the 1's with 2's for the second network)**
 
+## 10/8/21 Lab 6-2
+* 
+
 # Definitions
 * [[ip address]]
 
