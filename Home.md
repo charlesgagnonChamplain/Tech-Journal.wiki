@@ -8,6 +8,7 @@
 * [Lab 4-2 - Observing ARP in Packet Tracer](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92021-lab-4-2)
 * [Lab 4-3 - Simple Two Network](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92021-lab-4-3)
 * [Lab 5-1 - Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92821-lab-5-1)
+* [Lab 6-2 - Classful Subnetting](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#10821-lab-6-2)
 
 ## Topics
 * [[Intro to Networking]]
