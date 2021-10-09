@@ -62,7 +62,16 @@
     * **EX: use 192.168.1.1 for the first network router port IP and default gateway, then 192.168.1.10, ...1.11, ...1.12 for machines AND THEN replace all the 1's with 2's for the second network)**
 
 ## 10/8/21 Lab 6-2
-* 
+* We will use Packet Tracer to Model our /26 networks from scratch (no starter file).  We will introduce how to add a new module to your router as well as use both serial links and RIP to allow routers to communicate their routes with one another
+* To send a PDU, go to the toolbar and click on the letter. Then click on the source machine and then the destination machine
+* Use the Simulation Tool to troubleshoot where the packet was dropped
+* To use the Serial DCE wire, you need serial ports on your routers
+  * From there, you need to add an IP Address to the ports, mainly by subnetting the network to give you IPs to work with.
+  * To subnet, the IPs should be 2 apart from each other. EX: Network Address is 33, so first serial port is 34 and last is 36
+* Troubleshooting
+  * The Gateway is the increment + 1 so for a /26 network where the increment is 64, the gateway would be 65 for the next network
+  * The first and last IPs are reserved for the network and broadcast address, so always skip the first IP when subnetting to find the first useable IP
+  * If there is a clash of IPs where another is being used, check the subnet mask to see if they are all consistent and then look at each device in the network
 
 # Definitions
 * [[ip address]]
