@@ -73,6 +73,15 @@
   * The first and last IPs are reserved for the network and broadcast address, so always skip the first IP when subnetting to find the first useable IP
   * If there is a clash of IPs where another is being used, check the subnet mask to see if they are all consistent and then look at each device in the network
 
+## 10/15/21 Lab 7-1
+* Create two networks and link them using subnetting
+* The most difficult part was linking the two networks to communicate with each other. Each router was successful with pings within it, but it took a while to figure out what was wrong before the two routers could ping each other
+* Learned how subnetting increments work with binary and how to allocate a certain number of bits for the hosts given
+  * EX: requires 612 hosts, you need a max of 1024 because 512 is too small, therefore a /22
+* Troubleshooting
+  * The first useable host is the network address + 2 if a router is used, otherwise it is just + 1 since there is no gateway
+  * Use the sticky notes to write down the subnetting addresses for each subnetwork; easier to troubleshoot problems
+
 # Definitions
 * [[ip address]]
 
