@@ -81,6 +81,10 @@
 * Troubleshooting
   * The first useable host is the network address + 2 if a router is used, otherwise it is just + 1 since there is no gateway
   * Use the sticky notes to write down the subnetting addresses for each subnetwork; easier to troubleshoot problems
+  * Need to enable RIP
+    * Go to the CLI in the router
+    * Type 'enter', then 'configure terminal', then 'router rip', and then 'version 2'
+    * Finally type 'network ...' for every network (enter the default gateway for each) on the router which can be viewed by hovering over the router
 
 # Definitions
 * [[ip address]]
