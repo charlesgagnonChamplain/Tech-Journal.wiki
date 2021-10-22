@@ -18,4 +18,4 @@
 * [[Addressing]]
 * [[LAN and ARP]]
 * [[Packet Tracer]]
-* [[IP Addresses and Subnetting]] todo
+* [[IP Addresses and Subnetting]]
