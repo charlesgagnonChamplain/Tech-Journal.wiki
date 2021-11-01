@@ -91,7 +91,9 @@
   * Read documentation for routing IPs
 
 ## 10/31/21 Lab 9-2
-* 
+* Troubleshooting
+  * Nothing will work unless 'ip route' is used
+  * ip route always has the Network IP (ending in X.X.X.0 most likely) as the first parameter
 
 ## 11/1/21 Lab 9-3
 * 
