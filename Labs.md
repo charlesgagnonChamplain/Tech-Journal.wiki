@@ -87,15 +87,29 @@
     * Finally type 'network ...' for every network (enter the default gateway for each) on the router which can be viewed by hovering over the router
 
 ## 10/31/21 Lab 9-1
+* Observe and reflect the implications of internetworking when connecting multiple routers
+* The routers start without having the ability to communicate with each other
+* To fix this, we use static routing
+  * Go to CLI, press enter, type enable, then type config terminal
+  * Type 'ip route' followed by the network address of the other network that the router is connected to, its subnet mask, and the serial port IP network address
+* Use 'show ip route' to look at a routing table of all the networks the router can reach
 * Troubleshooting
   * Read documentation for routing IPs
 
 ## 10/31/21 Lab 9-2
+* Configure two routers and multiple subnets using static routes.
+* Set up a subnetting table with multiple networks
+* Set up ip routing like in Lab 9-1
 * Troubleshooting
   * Nothing will work unless 'ip route' is used
   * ip route always has the Network IP (ending in X.X.X.0 most likely) as the first parameter
 
 ## 11/1/21 Lab 9-3
+* Enable and observe RIPv2 on a router
+* To start enabling RIP, go to the router's CLI
+  * Press enter, type enable, then type config terminal, router rip, version 2
+  * Format for adding a network is 'network _networkAddress_'
+* After this is set up, RIP packets will be traversing the network automatically
 * Troubleshooting
   * Don't forget to add 'enable' before typing anything in the CLI in order to get to 'Router#  '
   * In the CLI, you may have to use 'exit' multiple times to go backwards in directories
