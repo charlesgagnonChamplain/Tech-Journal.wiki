@@ -96,7 +96,9 @@
   * ip route always has the Network IP (ending in X.X.X.0 most likely) as the first parameter
 
 ## 11/1/21 Lab 9-3
-* 
+* Troubleshooting
+  * Don't forget to add 'enable' before typing anything in the CLI in order to get to 'Router#  '
+  * In the CLI, you may have to use 'exit' multiple times to go backwards in directories
 
 # Definitions
 * [[ip address]]
