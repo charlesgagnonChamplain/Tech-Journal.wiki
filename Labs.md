@@ -87,7 +87,8 @@
     * Finally type 'network ...' for every network (enter the default gateway for each) on the router which can be viewed by hovering over the router
 
 ## 10/31/21 Lab 9-1
-* 
+* Troubleshooting
+  * Read documentation for routing IPs
 
 ## 10/31/21 Lab 9-2
 * 
