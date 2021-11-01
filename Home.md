@@ -10,6 +10,9 @@
 * [Lab 5-1 - Routing](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#92821-lab-5-1)
 * [Lab 6-2 - Classful Subnetting](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#10821-lab-6-2)
 * [Lab 7-1 - VLSM](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#101521-lab-7-1)
+* [Lab 9-1 - Static Routing Part 1](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#103121-lab-9-1)
+* [Lab 9-2 - Static Routing Part 2](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#103121-lab-9-2)
+* [Lab 10-1 - RIP](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#103121-lab-10-1)
 
 ## Topics
 * [[Intro to Networking]]
