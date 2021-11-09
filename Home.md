@@ -13,6 +13,8 @@
 * [Lab 9-1 - Static Routing Part 1](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#103121-lab-9-1)
 * [Lab 9-2 - Static Routing Part 2](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#103121-lab-9-2)
 * [Lab 10-1 - RIP](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#103121-lab-10-1)
+* [Lab 11-1 - VLANs Part 1](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#11921-lab-11-1)
+* [Lab 11-2 - VLANs Part 2](https://github.com/charlesgagnonChamplain/Tech-Journal/wiki/Labs#11921-lab-11-2)
 
 ## Topics
 * [[Intro to Networking]]
