@@ -23,3 +23,5 @@
 * [[Packet Tracer]]
 * [[IP Addresses and Subnetting]]
 * [[Static Routing]]
+* [[Dynamic Routing]]
+* [[VLANs]]
