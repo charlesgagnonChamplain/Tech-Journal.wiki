@@ -114,6 +114,26 @@
   * Don't forget to add 'enable' before typing anything in the CLI in order to get to 'Router#  '
   * In the CLI, you may have to use 'exit' multiple times to go backwards in directories
 
+## 11/9/21 Lab 11-1
+* To add VLANs, go to the switch that the PCs are connected to, then Config, and find VLAN database
+  * Each VLAN needs a name and a number associated with it
+  * Then you need to configure each of the ports on the switch to it's associated VLAN using Access
+  * Finally, configure the Gigabyte port by changing it to Trunk and selecting all (or just the VLANs you created) of the VLANs
+* Troubleshooting  
+  * You need to create the VLANs on all switches that are using the VLANs
+  * They cannot ping each other just yet
+
+## 11/9/21 Lab 11-2
+* To get them to communicate between each other, go to one of the switches and select the next open port and change it to Trunk
+* Then in the CLI, enter the following:
+  * config terminal
+  * interface FastEthernet0/x
+  * switchport trunk native vlan 10
+  * switchport nonegotiate
+  * exit
+* Troubleshooting
+  * Make sure you are in the ports menu in the CLI before entering any commands
+
 # Definitions
 * [[ip address]]
 
