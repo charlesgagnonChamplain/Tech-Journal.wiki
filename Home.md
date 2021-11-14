@@ -26,4 +26,4 @@
 * [[IP Addresses and Subnetting]]
 * [[Static Routing]]
 * [[Dynamic Routing]]
-* [[VLANs]]
+* [[VLANs]] todo
