@@ -27,3 +27,4 @@
 * [[Static Routing]]
 * [[Dynamic Routing]]
 * [[VLANs]]
+* [[Troubleshooting Methods]]
