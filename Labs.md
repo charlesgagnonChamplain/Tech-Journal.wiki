@@ -133,6 +133,7 @@
   * exit
 * Troubleshooting
   * Make sure you are in the ports menu in the CLI before entering any commands
+  * Each FastEthernet port connected to the machines should have their own VLAN, whereas the switch's Gigabyte ethernet port should have all selected and be under "trunk"
 
 # Definitions
 * [[ip address]]
